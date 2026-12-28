@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root {
+  font-family: 'DM Sans', sans-serif;
+  color: #eef2ff;
+  background: #0b0e26;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  --bg: #0b0e26;
+  --surface: #121735;
+  --surface-strong: #182257;
+  --ink: #eef2ff;
+  --muted: #b6bdd7;
+  --purple: #b24dff;
+  --lilac: #dfd0ff;
+  --border: rgba(185, 148, 255, 0.2);
+  --wrap: 1160px;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 96px; overflow-x: clip; }
+body {
+  margin: 0;
+  min-width: 320px;
+  background:
+    radial-gradient(ellipse at 80% 10%, rgba(39, 52, 120, 0.2), transparent 36%),
+    linear-gradient(180deg, #0c112b, #0b0e26 70%);
+  color: var(--ink);
+}
+body.menu-open { overflow: hidden; }
+button, input, textarea { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+a { color: inherit; }
+img { display: block; max-width: 100%; }
+::selection { color: white; background: #7630ba; }
+.section-shell { width: min(var(--wrap), calc(100% - 64px)); margin-inline: auto; }
+.section-block { padding-block: 86px; }
+.icon { width: 21px; height: 21px; flex: 0 0 auto; }
+.section-heading { margin-bottom: 28px; }
+.section-heading h2, .about-copy h2, .contact-copy h2 {
+  font-family: Manrope, sans-serif;
+  font-size: clamp(2rem, 4vw, 2.7rem);
+  line-height: 1.15;
+  letter-spacing: -0.04em;
+  margin: 0 0 10px;
+}
+.section-heading > p:last-child { color: var(--muted); margin: 0; }
+.section-kicker {
+  color: #e0a4ff;
+  font-size: .78rem;
+  letter-spacing: .13em;
+  text-transform: uppercase;
+  font-weight: 700;
+  margin: 0 0 13px;
+}
+.button {
+  min-height: 48px;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 9px;
+  border-radius: 999px;
+  padding: 0 20px;
+  color: var(--ink);
+  text-decoration: none;
+  font-size: .91rem;
+  font-weight: 700;
+  transition: transform .2s, background .2s, border-color .2s;
+}
+.button:hover { transform: translateY(-2px); }
+.button-primary { color: white; background: #8a2be2; box-shadow: 0 8px 25px rgba(138, 43, 226, .22); }
+.button-primary:hover { background: #9a41ee; }
+.button-secondary { border: 1px solid rgba(185, 148, 255, .36); background: rgba(24, 34, 87, .45); }
+.button-secondary:hover { background: rgba(120, 77, 192, .2); border-color: #bd8bff; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+}
