@@ -1,4 +1,4 @@
-import { githubProfileSearch, linkedInProfileSearch } from '../data/portfolio';
+import { githubProfileUrl, linkedInProfileSearch } from '../data/portfolio';
 import { icon } from './icons';
 
 export function footer(): string {
@@ -7,7 +7,7 @@ export function footer(): string {
       <a class="brand" href="#home"><span class="brand-mark">DT</span><span>Dani Tessema</span></a>
       <p>Code. Learn. Innovate.</p>
       <div class="footer-socials">
-        <a href="${githubProfileSearch}" target="_blank" rel="noreferrer" aria-label="Search GitHub for Dani Tessema">${icon('github')}</a>
+        <a href="${githubProfileUrl}" target="_blank" rel="noreferrer" aria-label="Dani Tessema on GitHub">${icon('github')}</a>
         <a href="${linkedInProfileSearch}" target="_blank" rel="noreferrer" aria-label="Search LinkedIn for Dani Tessema">in</a>
         <a href="mailto:boyd22140@gmail.com" aria-label="Email Dani Tessema">${icon('mail')}</a>
       </div>

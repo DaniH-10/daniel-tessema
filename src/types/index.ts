@@ -15,5 +15,5 @@ export interface Project {
   image: string;
   imageAlt: string;
   technologies: string[];
-  repositorySearch: string;
+  demoUrl?: string;
 }

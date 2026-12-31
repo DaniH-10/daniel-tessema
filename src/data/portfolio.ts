@@ -42,7 +42,7 @@ export const projects: Project[] = [
     image: '/images/visit.jpg',
     imageAlt: 'Preview of the Visit Ethiopia tourism website',
     technologies: ['HTML', 'CSS', 'Responsive Design'],
-    repositorySearch: 'Visit Ethiopia Website',
+    demoUrl: 'https://visit-ethiopia-tau.vercel.app',
   },
   {
     title: 'Apple Homepage Clone',
@@ -51,11 +51,10 @@ export const projects: Project[] = [
     image: '/images/apple.png',
     imageAlt: 'Preview of the Apple homepage recreation',
     technologies: ['HTML', 'CSS', 'Responsive Design'],
-    repositorySearch: 'Apple Homepage Clone',
+    demoUrl: 'https://apple-website-clone1-livid.vercel.app/',
   },
 ];
 
-export const githubProfileSearch =
-  'https://github.com/search?q=Dani+Tessema&type=users';
+export const githubProfileUrl = 'https://github.com/DaniH-10';
 export const linkedInProfileSearch =
   'https://www.linkedin.com/search/results/people/?keywords=Dani%20Tessema';

@@ -1,4 +1,4 @@
-import { githubProfileSearch, linkedInProfileSearch } from '../data/portfolio';
+import { githubProfileUrl, linkedInProfileSearch } from '../data/portfolio';
 import { icon } from '../components/icons';
 
 export function contactSection(): string {
@@ -10,7 +10,7 @@ export function contactSection(): string {
         <div class="contact-details">
           <a href="mailto:boyd22140@gmail.com">${icon('mail')}<span>boyd22140@gmail.com</span></a>
           <a href="https://maps.google.com/?q=Jimma,Ethiopia" target="_blank" rel="noreferrer">${icon('map')}<span>Jimma, Ethiopia</span></a>
-          <a href="${githubProfileSearch}" target="_blank" rel="noreferrer">${icon('github')}<span>GitHub</span></a>
+          <a href="${githubProfileUrl}" target="_blank" rel="noreferrer">${icon('github')}<span>GitHub</span></a>
           <a href="${linkedInProfileSearch}" target="_blank" rel="noreferrer"><span class="linkedin-mark">in</span><span>LinkedIn</span></a>
         </div>
         <p class="availability"><span class="status-dot"></span> Open for freelance and internship opportunities.</p>

@@ -1,5 +1,6 @@
-import type { Project, Service, Skill } from '../types';
-import { icon } from './icons';
+import type { Project, Service, Skill } from "../types";
+import { icon } from "./icons";
+import { githubProfileUrl } from "../data/portfolio";
 
 export function skillCard(skill: Skill): string {
   return `<article class="skill-card">${icon(skill.icon)}<span>${skill.name}</span></article>`;
@@ -16,8 +17,10 @@ export function serviceCard(service: Service): string {
 export function projectCard(project: Project): string {
   const tags = project.technologies
     .map((technology) => `<span>${technology}</span>`)
-    .join('');
-  const repositoryUrl = `https://github.com/search?q=${encodeURIComponent(project.repositorySearch)}&type=repositories`;
+    .join("");
+  const demo = project.demoUrl
+    ? `<a class="button button-primary demo-link" href="${project.demoUrl}" target="_blank" rel="noopener noreferrer">Visit live site ${icon("arrow")}</a>`
+    : '<span class="demo-unavailable" title="A live demo link was not provided">Live demo not linked</span>';
   return `<article class="project-card">
     <div class="project-image"><img src="${project.image}" alt="${project.imageAlt}" loading="lazy"></div>
     <div class="project-content">
@@ -25,8 +28,8 @@ export function projectCard(project: Project): string {
       <p>${project.description}</p>
       <div class="tech-tags">${tags}</div>
       <div class="project-actions">
-        <span class="demo-unavailable" title="A live demo link was not provided">Live demo not linked</span>
-        <a class="button button-secondary" href="${repositoryUrl}" target="_blank" rel="noreferrer">Find on GitHub ${icon('arrow')}</a>
+        ${demo}
+        <a class="button button-secondary" href="${githubProfileUrl}" target="_blank" rel="noopener noreferrer">Find on GitHub ${icon("arrow")}</a>
       </div>
     </div>
   </article>`;
