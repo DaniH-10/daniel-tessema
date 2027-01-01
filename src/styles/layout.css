@@ -44,7 +44,7 @@
 .scroll-cue { position: absolute; bottom: 27px; left: 0; text-decoration: none; color: #aeb5d0; font-size: .77rem; letter-spacing: .06em; text-transform: uppercase; }
 .scroll-cue span { color: #d6abff; padding-left: 6px; }
 .about { display: grid; grid-template-columns: .83fr 1.17fr; gap: 55px; align-items: center; padding: 42px; border: 1px solid rgba(163, 93, 255, .2); border-radius: 28px; background: linear-gradient(135deg, rgba(163,93,255,.16), rgba(15,19,46,.86) 55%); }
-.about-photo { height: 370px; overflow: hidden; border-radius: 21px; border: 1px solid var(--border); }
+.about-photo { height: 370px; overflow: hidden; position: relative; border-radius: 21px; border: 1px solid var(--border); }
 .about-photo img { width: 100%; height: 100%; object-fit: cover; }
 .about-copy h2 { margin-bottom: 16px; }
 .section-description { color: rgba(231,236,255,.76); line-height: 1.85; margin: 0; }
@@ -71,7 +71,7 @@
 .projects-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
 .project-card { overflow: hidden; background: #15102d; border: 1px solid #7925d5; border-radius: 20px; transition: border-color .2s, transform .2s; }
 .project-card:hover { border-color: #c000ff; transform: translateY(-3px); }
-.project-image { height: 290px; overflow: hidden; background: #0c0b1c; }
+.project-image { height: 290px; overflow: hidden; position: relative; background: #0c0b1c; }
 .project-image img { width: 100%; height: 100%; object-fit: cover; object-position: top; }
 .project-content { padding: 23px; }
 .project-content h3 { font: 700 1.3rem Manrope, sans-serif; margin: 0 0 12px; }

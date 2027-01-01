@@ -1,12 +1,31 @@
+export type IconName =
+  | 'code'
+  | 'palette'
+  | 'braces'
+  | 'terminal'
+  | 'coffee'
+  | 'monitor'
+  | 'git'
+  | 'github'
+  | 'layers'
+  | 'shield'
+  | 'sparkles'
+  | 'menu'
+  | 'close'
+  | 'arrow'
+  | 'mail'
+  | 'map'
+  | 'send';
+
 export interface Skill {
   name: string;
-  icon: string;
+  icon: IconName;
 }
 
 export interface Service {
   title: string;
   description: string;
-  icon: string;
+  icon: IconName;
 }
 
 export interface Project {
